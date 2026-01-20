@@ -46,10 +46,10 @@ $page_title = "Beranda";
     background-position: center;
     background-repeat: no-repeat;
     color: white;
-    padding: 100px 0;
+    padding: 80px 0; /* Increased padding */
     text-align: center;
     overflow: hidden;
-    min-height: 80vh;
+    min-height: 70vh; /* Increased height */
     display: flex;
     align-items: center;
 }
@@ -72,7 +72,7 @@ $page_title = "Beranda";
 .hero p {
     font-size: 1.2rem;
     line-height: 1.6;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     opacity: 0.9;
     animation: fadeInUp 1s ease 0.2s both;
 }
@@ -229,22 +229,22 @@ $page_title = "Beranda";
     <div class="container">
         <div class="stats-grid">
             <div class="stat-item">
-                <div class="stat-number" id="stat-schools">0</div>
+                <div class="stat-number text-blue" id="stat-schools">0</div>
                 <div class="stat-label">Sekolah</div>
             </div>
             
             <div class="stat-item">
-                <div class="stat-number" id="stat-students">0</div>
+                <div class="stat-number text-green" id="stat-students">0</div>
                 <div class="stat-label">Siswa</div>
             </div>
             
             <div class="stat-item">
-                <div class="stat-number" id="stat-teachers">0</div>
+                <div class="stat-number text-purple" id="stat-teachers">0</div>
                 <div class="stat-label">Guru</div>
             </div>
             
             <div class="stat-item">
-                <div class="stat-number" id="stat-achievements">0</div>
+                <div class="stat-number text-orange" id="stat-achievements">0</div>
                 <div class="stat-label">Prestasi</div>
             </div>
         </div>

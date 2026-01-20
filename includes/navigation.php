@@ -1,6 +1,6 @@
 <nav class="main-nav">
     <ul class="nav-list">
-        <li><a href="<?php echo BASE_URL; ?>index.php" class="<?php echo basename($_SERVER['PHP_SELF']) == 'index.php' ? 'active' : ''; ?>">
+        <li><a href="<?php echo BASE_URL; ?>index.php" class="<?php echo (basename($_SERVER['PHP_SELF']) == 'index.php' && strpos($_SERVER['REQUEST_URI'], '/modules/') === false) ? 'active' : ''; ?>">
             <i class="fas fa-home"></i> Beranda
         </a></li>
         <li><a href="<?php echo BASE_URL; ?>modules/berita/index.php" class="<?php echo strpos($_SERVER['REQUEST_URI'], 'berita') !== false ? 'active' : ''; ?>">

@@ -65,8 +65,13 @@ body {
 }
 
 @keyframes spin {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
 }
 
 /* Header */
@@ -156,12 +161,12 @@ body {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.8)), 
-                url('../images/hero-bg.jpg') center/cover no-repeat;
+    background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.8)),
+        url('../images/hero-bg.jpg') center/cover no-repeat;
     color: var(--white);
-    padding: 100px 0;
+    padding: 60px 0;
     text-align: center;
-    margin-bottom: 60px;
+    margin-bottom: 0;
 }
 
 .hero h1 {
@@ -199,12 +204,12 @@ body {
 
 /* Section Styles */
 .section {
-    padding: 80px 0;
+    padding: 30px 0;
 }
 
 .section-header {
     text-align: center;
-    margin-bottom: 50px;
+    margin-bottom: 15px;
 }
 
 .section-header h2 {
@@ -237,15 +242,21 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 30px;
-    margin-top: 40px;
+    margin-top: 20px;
 }
 
 .card {
     background-color: var(--white);
-    border-radius: var(--border-radius);
+    border-radius: 15px;
+    /* Matched to stats */
     overflow: hidden;
-    box-shadow: var(--shadow);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    /* Soft shadow */
     transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #eee;
 }
 
 .card:hover {
@@ -261,6 +272,16 @@ body {
 
 .card-body {
     padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-date {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 10px;
+    display: block;
 }
 
 .card-title {
@@ -271,8 +292,17 @@ body {
 
 .card-text {
     color: var(--text-light);
-    margin-bottom: 20px;
+    margin-bottom: 25px;
     line-height: 1.7;
+    flex-grow: 1;
+    /* Pushes button down */
+}
+
+/* Button Width Fix */
+.card-body .btn {
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
 }
 
 .card-meta {
@@ -283,13 +313,13 @@ body {
     font-size: 0.9rem;
     padding-top: 15px;
     border-top: 1px solid #eee;
+    margin-top: 20px;
 }
 
 /* Statistics */
 .stats {
-    background-color: var(--primary-color);
-    color: var(--white);
-    padding: 80px 0;
+    background-color: transparent;
+    padding: 30px 0;
 }
 
 .stats-grid {
@@ -300,26 +330,59 @@ body {
 }
 
 .stat-item {
-    padding: 30px;
+    background: var(--white);
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    /* Soft shadow like reference */
+    border: 1px solid #eee;
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
 .stat-number {
     font-size: 3rem;
     font-weight: 700;
-    color: var(--secondary-color);
     margin-bottom: 10px;
 }
 
+.text-blue {
+    color: #2563eb;
+}
+
+/* Vivid Blue */
+.text-green {
+    color: #16a34a;
+}
+
+/* Green */
+.text-purple {
+    color: #9333ea;
+}
+
+/* Purple */
+.text-orange {
+    color: #d97706;
+}
+
+/* Orange/Gold */
+
 .stat-label {
     font-size: 1.1rem;
-    opacity: 0.9;
+    color: #64748b;
+    /* Slate Grey */
+    font-weight: 500;
 }
 
 /* Footer */
 .footer {
     background-color: var(--dark-color);
     color: var(--white);
-    padding: 60px 0 20px;
+    padding: 40px 0 20px;
 }
 
 .footer-content {
@@ -526,7 +589,7 @@ textarea.form-control {
     .hero h1 {
         font-size: 2.3rem;
     }
-    
+
     .section {
         padding: 60px 0;
     }
@@ -536,7 +599,7 @@ textarea.form-control {
     .mobile-menu-btn {
         display: block;
     }
-    
+
     .main-nav {
         position: fixed;
         top: 80px;
@@ -547,27 +610,27 @@ textarea.form-control {
         transition: var(--transition);
         box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
     }
-    
+
     .main-nav.active {
         left: 0;
     }
-    
+
     .nav-list {
         flex-direction: column;
     }
-    
+
     .nav-list li {
         margin: 10px 0;
     }
-    
+
     .hero {
         padding: 80px 0;
     }
-    
+
     .hero h1 {
         font-size: 2rem;
     }
-    
+
     .section-header h2 {
         font-size: 1.8rem;
     }
@@ -577,15 +640,15 @@ textarea.form-control {
     .container {
         padding: 0 15px;
     }
-    
+
     .logo-text h1 {
         font-size: 1rem;
     }
-    
+
     .hero h1 {
         font-size: 1.7rem;
     }
-    
+
     .card-grid {
         grid-template-columns: 1fr;
     }

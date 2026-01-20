@@ -91,23 +91,23 @@ try {
                     <span class="tags-label">
                         <i class="fas fa-tags"></i> Tags:
                     </span>
-                    <a href="#" class="tag">Pendidikan</a>
-                    <a href="#" class="tag">Desa</a>
-                    <a href="#" class="tag">Berita</a>
+                    <a href="javascript:void(0)" class="tag">Pendidikan</a>
+                    <a href="javascript:void(0)" class="tag">Desa</a>
+                    <a href="javascript:void(0)" class="tag">Berita</a>
                 </div>
                 
                 <div class="share-buttons">
                     <span class="share-label">Bagikan:</span>
-                    <a href="#" class="share-btn facebook">
+                    <a href="javascript:void(0)" class="share-btn facebook">
                         <i class="fab fa-facebook-f"></i>
                     </a>
-                    <a href="#" class="share-btn twitter">
+                    <a href="javascript:void(0)" class="share-btn twitter">
                         <i class="fab fa-twitter"></i>
                     </a>
-                    <a href="#" class="share-btn whatsapp">
+                    <a href="javascript:void(0)" class="share-btn whatsapp">
                         <i class="fab fa-whatsapp"></i>
                     </a>
-                    <a href="#" class="share-btn telegram">
+                    <a href="javascript:void(0)" class="share-btn telegram">
                         <i class="fab fa-telegram"></i>
                     </a>
                 </div>

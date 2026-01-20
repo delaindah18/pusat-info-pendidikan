@@ -9,10 +9,10 @@
                     <p>Desa Ofa Padang Mahondang</p>
                     <p>Menyediakan informasi pendidikan terpadu untuk kemajuan desa.</p>
                     <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="javascript:void(0)" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="javascript:void(0)" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="javascript:void(0)" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="javascript:void(0)" title="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
                 
